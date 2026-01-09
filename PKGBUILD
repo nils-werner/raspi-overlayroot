@@ -1,6 +1,6 @@
 pkgname=overlayroot
 pkgver=0.2
-pkgrel=2
+pkgrel=3
 pkgdesc="overlayFS root file system"
 arch=('any')
 url="https://github.com/nils-werner/arch-overlayroot"
@@ -24,7 +24,7 @@ sha256sums=(
   # 'initcpio-install-overlayroot'
   '3f197246d31439c84d7433609628126354c02bc496b72291cf884a21d1e1d492'
   # 'initcpio-hooks-overlayroot'
-  '7e8e5a9e813e46aa679a276b7475c0601d4124f3c35d21797330769a9b21d21d'
+  'b0ba56f7e084d5fa461baef7f34ebaf2ff7ecd21fa97246b1856d9cc93f22c26'
   # 'rwrootfs'
   '75b8c2ebe9e08e58f207a82aa93cfdd0b46a2255e49493cf6fedfe97cc61bd98'
   # 'fsck.overlay'
