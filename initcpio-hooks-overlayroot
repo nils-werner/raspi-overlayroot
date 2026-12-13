@@ -18,14 +18,14 @@ run_hook() {
 
 run_latehook() {
   if [ "${overlayroot}" ]; then
-    # Remove /sysroot symlink, rootfs is now mounted into /sysroot, and replace it with empty directory
+    # Remove /sysroot symlink, and replace it with empty directory. rootfs is now mounted into /overlay/lower.
     rm /sysroot
     mkdir -p /sysroot
 
     # Build overlay FS and mount it to /sysroot
     mount -t overlay overlay -o lowerdir=/overlay/lower,upperdir=/overlay/upper,workdir=/overlay/work /sysroot
 
-    # Link overlay mount into sysroot, so we can work on it while the machine is running
+    # Link overlay mount into /sysroot/overlay, so we can work on it while the machine is running
     mkdir -p /sysroot/overlay
     mount -n -o rbind /overlay /sysroot/overlay
   fi;
